@@ -82,3 +82,12 @@ WebView2 用来承载应用内的网页界面，可以由应用在后台启动�
 反馈时请写明 Windows 和输入法版本、缩放比例、现象、结束哪个归属的进程后是否恢复。截图请遮住用户名、私人文件名和账号信息。本项目是用户整理的案例，不是微信输入法官方项目，也不是补丁或一键修复工具。
 
 文档与原创插图按 [MIT License](LICENSE) 开放复用；外部链接内容遵循原作者许可。
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>
