@@ -1,7 +1,5 @@
 # 微信输入法导致桌面点不动，怎么解决
 
-**[夸克网盘离线下载](https://pan.quark.cn/s/3179b01e61ad)**　下载源码 ZIP 后解压，保留完整目录结构。 文件夹内附版本和 SHA-256 校验值。
-
 桌面中间点不动，只有左右边缘能开始框选？本案例定位到微信输入法启动的空白窗口，关闭对应进程后恢复。
 
 **这是一个已验证的 Windows 本机案例和处理指南。**它记录了现场恢复方法；具体触发条件、其他版本是否受影响，以及是否会复发，仍未确认。
@@ -80,6 +78,8 @@ WebView2 用来承载应用内的网页界面，可以由应用在后台启动�
 - [完整排查报告、原理解释与可复制的厂商反馈摘要](docs/case-report.md)
 - [问题讨论 / 提交自己的案例](https://github.com/touensan/wetype-desktop-fix/issues)
 - 原创插图的可编辑文件：[遮挡原理 SVG](assets/desktop-overlay.svg)、[手动步骤 SVG](assets/manual-steps.svg)。均为示意图，不是真实界面截图。
+
+[从 GitHub 下载完整资料](https://github.com/touensan/wetype-desktop-fix/archive/refs/heads/main.zip)。如果在中国大陆访问 GitHub 时下载缓慢或连接不稳定，可改用[夸克网盘备用下载](https://pan.quark.cn/s/3179b01e61ad)。
 
 反馈时请写明 Windows 和输入法版本、缩放比例、现象、结束哪个归属的进程后是否恢复。截图请遮住用户名、私人文件名和账号信息。本项目是用户整理的案例，不是微信输入法官方项目，也不是补丁或一键修复工具。
 
